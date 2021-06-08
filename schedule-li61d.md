@@ -9,7 +9,7 @@ Edit example:
 * 09:30-10:00 - available, edit with group and student numbers.
 * 10:00-10:30 - available, edit with group and student numbers.
 * 10:30-11:00 - available, edit with group and student numbers.
-* 11:00-11:30 - available, edit with group and student numbers.
+* 11:00-11:30 - G08, 46008, 46078, 46107
 * 11:30-12:00 - available, edit with group and student numbers.
 * 12:00-12:30 - available, edit with group and student numbers.
 
