@@ -1,5 +1,9 @@
 # Presentation Schedule - LI61D
 
+Edit example:
+
+* 09:30-11:00 - G01, 12345, 45678, 13568
+
 ## Tuesday, 22 June
 
 * 09:30-10:00 - available, edit with group and student numbers.
