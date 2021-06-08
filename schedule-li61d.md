@@ -1,4 +1,4 @@
-# DRAFT - Presentation Schedule - LI61D
+# Presentation Schedule - LI61D
 
 ## Tuesday, 22 June
 
@@ -12,9 +12,9 @@
 * 14:30-15:00 - available, edit with group and student numbers.
 * 15:00-15:30 - available, edit with group and student numbers.
 * 15:30-16:00 - available, edit with group and student numbers.
+* 16:00-16:30 - available, edit with group and student numbers.
 * 16:30-17:00 - available, edit with group and student numbers.
 * 17:00-17:30 - available, edit with group and student numbers.
-* 17:30-18:00 - available, edit with group and student numbers.
 
 ## Wednesday, 23 June
 
