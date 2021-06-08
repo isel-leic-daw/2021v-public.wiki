@@ -10,7 +10,7 @@ Edit example:
 * 10:00-10:30 - available, edit with group and student numbers.
 * 10:30-11:00 - available, edit with group and student numbers.
 * 11:00-11:30 - G08, 46008, 46078, 46107
-* 11:30-12:00 - G05, 43534, 43586, 46049
+* 11:30-12:00 - available, edit with group and student numbers.
 * 12:00-12:30 - available, edit with group and student numbers.
 
 * 14:30-15:00 - available, edit with group and student numbers.
@@ -23,7 +23,7 @@ Edit example:
 ## Wednesday, 23 June
 
 * 12:30-13:00 - available, edit with group and student numbers.
-* 13:00-13:30 - available, edit with group and student numbers.
+* 13:00-13:30 - G27, 46433, 46421, 46429
 * 13:30-14:00 - available, edit with group and student numbers. 
 
 ## Thursday, 24 June
