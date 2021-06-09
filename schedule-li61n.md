@@ -14,7 +14,7 @@ Edit example:
 * 22:30-23:00 - available, edit with the group and student numbers.
 
 ## Wednesday, 23rd June  
-* 18:30-19:00 - available, edit with the group and student numbers.
+* 18:30-19:00 - G01, 45094, 44838, 44869
 * 19:00-19:30 - available, edit with the group and student numbers.
 * 19:30-20:00 - available, edit with the group and student numbers.
 * 20:00-20:30 - available, edit with the group and student numbers.
