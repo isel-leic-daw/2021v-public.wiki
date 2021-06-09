@@ -7,7 +7,7 @@ Edit example:
 ## Tuesday, 22 June
 
 * 09:30-10:00 - available, edit with group and student numbers.
-* 10:00-10:30 - available, edit with group and student numbers.
+* 10:00-10:30 - G15, 46430, 46431, 46584
 * 10:30-11:00 - G07, 43874, 45225, 45245
 * 11:00-11:30 - G08, 46008, 46078, 46107
 * 11:30-12:00 - G05, 43534, 43586, 46049
